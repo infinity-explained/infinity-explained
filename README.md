@@ -49,7 +49,7 @@ I'm **The Prodigy Abdullah**, a **Vibe Coder** from **Lahore, Pakistan**, buildi
 | **Image-Resizer-Enhancer** | Aura of Walls image resizer/enhancer for print sizes | [Live site](https://infinity-explained.github.io/Image-Resizer-Enhancer/) |
 | **The-Prodigy-Abdullah--Official** | Official hub with channels, contact, and OmniDimension agent | [Live site](https://infinity-explained.github.io/The-Prodigy-Abdullah--Official/) |
 | **Infinity Explained** | Physics & math shorts website | [Live site](https://infinity-explained.github.io/) |
-| **Ai-Face-scanner** | Aura of Walls AI Face Scanner experience | [Live site](https://infinity-explained.github.io/Ai-Face-scanner/) |
+
 
 ---
 
